@@ -1,8 +1,11 @@
 language: node_js
 node_js:
-  - "6.11.5"
-cache: yarn
+  - "18"
+cache: npm
 branches:
   only: [master]
-script: yarn test
-dist: trusty
+install:
+  - npm install
+script:
+  - npm test
+dist: jammy

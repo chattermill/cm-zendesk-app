@@ -1,18 +1,14 @@
-Note: Run commands in the root app directory.
+Note: Use Node.js 18+ and run all commands from the repository root.
 
-Compile the app for DEV
-===============
-1) `yarn install`
-2) `yarn run watch`
-3) Open a new command line window in the root app directory
-4) `zat server -p dist` - Serves the app to your Zendesk instance with `?zat=true`
+## Develop locally
+1. `npm install` – installs local dev tooling (zcli).
+2. `npm run dev` – starts `zcli apps:server` and opens the Zendesk preview with live reload (requires `zcli login` first).
 
-Compile the app for PROD
-===============
-1) `yarn install`
-2) `yarn run build`
+## Package for deployment
+1. `npm install` (if not already done).
+2. `npm run build` – runs `scripts/package.js` to generate a clean `.zip` in `tmp/` (respects `.zcliignore`).
+3. Upload the generated `.zip` to the Zendesk Apps Marketplace on release.
 
-To run the tests
-===============
-1) `yarn install`
-2) `yarn test`
+## Validate before submitting
+1. `npm run validate` – runs `zcli apps:validate` against the current manifest and assets (requires active `zcli login` and network access).
+2. Resolve warnings or errors before packaging or publishing.

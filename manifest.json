@@ -1,5 +1,7 @@
 {
   "name": "Chattermill",
+  "version": "2.0.0",
+  "singleInstall": true,
   "author": {
     "name": "Chattermill Analytics Limited",
     "email": "support@chattermill.com",
@@ -8,10 +10,8 @@
   "defaultLocale": "en",
   "private": false,
   "location": {
-    "support": {
-    },
-    "chat":{
-    }
+    "support": {},
+    "chat": {}
   },
   "marketingOnly": true,
   "gaID": "UA-65053838-11"

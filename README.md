@@ -18,3 +18,7 @@ Please submit bug reports to [Insert Link](). Pull requests are welcome.
 
 ### Screenshot(s):
 [put your screenshots down here.]
+
+## Development
+
+This app targets Zendesk Apps Framework 2.0 and uses `@zendesk/zcli` for packaging. After `npm install`, run `npx zcli login -i` once to link your Zendesk profile. Use `npm run dev` for a live preview, `npm run build` to generate an uploadable zip in `tmp/`, and `npm run validate` before release. See `DEPLOY.md` for the full checklist.
